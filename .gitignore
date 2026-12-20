@@ -33,3 +33,14 @@ bin/
 
 ### Homework workspace ###
 workspace/
+
+### Gradle ###
+.gradle/
+build/
+
+### IDEA ###
+.idea/
+*.iml
+
+### Generated ###
+structure.json
